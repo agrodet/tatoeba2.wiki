@@ -18,7 +18,6 @@ A very rough categorization of the issues. Not all issues appear here ("hard bac
 
 
 # List
-* [Prevent removing sentences of lists editable by no one](https://github.com/Tatoeba/tatoeba2/issues/2111)
 * [Empty Sentence appearing as the first item on a list.](https://github.com/Tatoeba/tatoeba2/issues/1779)
 * [Sentences can be added/removed even when "Who can add/remove sentences" is set to "No one"](https://github.com/Tatoeba/tatoeba2/issues/1732)
 * [Possibility to have more restricted collaborative lists](https://github.com/Tatoeba/tatoeba2/issues/1704)
@@ -27,15 +26,13 @@ A very rough categorization of the issues. Not all issues appear here ("hard bac
 * [There are too many items on the drop-down "select" menu for public lists on the advanced search.](https://github.com/Tatoeba/tatoeba2/issues/1521)
 * [It takes too long to add translations from the same page into lists](https://github.com/Tatoeba/tatoeba2/issues/1460)
 * [It takes too long to add several lists ](https://github.com/Tatoeba/tatoeba2/issues/1394)
-* [After adding a translation, which is a duplicate, so the duplicate gets linked, clicking the list icon doesn't show the lists.](https://github.com/Tatoeba/tatoeba2/issues/1338) (On AndiPersti's ToDo)
 * [List Counts Don't Match -- On the List page and on the List of Lists](https://github.com/Tatoeba/tatoeba2/issues/1277)
 * [Restrict list to be editable by specifc members](https://github.com/Tatoeba/tatoeba2/issues/1159)
-* [An easier way to create lists](https://github.com/Tatoeba/tatoeba2/issues/929)
 * [Make it easier to remove a sentence from a list](https://github.com/Tatoeba/tatoeba2/issues/895)
 * [remember last criterion for sorting of list of lists](https://github.com/Tatoeba/tatoeba2/issues/662)
 * [in list view allow showing sentences "not directly translated into"](https://github.com/Tatoeba/tatoeba2/issues/611)
 * [Restrict each list to single lang, and display lists by lang](https://github.com/Tatoeba/tatoeba2/issues/239)
-* [Allow the creation of a list when "Add to list" is chosen for a sentence](https://github.com/Tatoeba/tatoeba2/issues/161)
+* [An easier way to create lists](https://github.com/Tatoeba/tatoeba2/issues/929) and [Allow the creation of a list when "Add to list" is chosen for a sentence](https://github.com/Tatoeba/tatoeba2/issues/161)
 
 
 # Search
@@ -54,7 +51,6 @@ A very rough categorization of the issues. Not all issues appear here ("hard bac
 * [Results in random order should be displayed without replacement](https://github.com/Tatoeba/tatoeba2/issues/1667) (On AndiPersti's ToDo)
 * [Possibility to search for non-native sentences](https://github.com/Tatoeba/tatoeba2/issues/1663)
 * [search should retain the settings used for the most recent search](https://github.com/Tatoeba/tatoeba2/issues/1652)
-* [Advanced Search Might Be Faster Than "Browse by Language", So This Might Be A Way to Improve the User Experience](https://github.com/Tatoeba/tatoeba2/issues/1616) (On AndiPersti's ToDo)
 * [In advanced search, offer the option to limit searches to sentences owned by "native speakers" that only claim one native language.](https://github.com/Tatoeba/tatoeba2/issues/1611)
 * [Search engine should ignore Arabic diacritics](https://github.com/Tatoeba/tatoeba2/issues/1595)
 * [Fulltext search criterion on translation](https://github.com/Tatoeba/tatoeba2/issues/1576)
@@ -105,7 +101,7 @@ A very rough categorization of the issues. Not all issues appear here ("hard bac
 * [Language levels and other icons in one's profile are wrongly rendered](https://github.com/Tatoeba/tatoeba2/issues/1985)
 * [It's unclear what "Relevance" means in the search options](https://github.com/Tatoeba/tatoeba2/issues/1926)
 * [On the Downloads page "9:00 GMT" needs to be "6:00"](https://github.com/Tatoeba/tatoeba2/issues/1920)
-* ["Add to list" icon is slightly clipped under some situations](https://github.com/Tatoeba/tatoeba2/issues/1709)
+* ["Add to list" icon is slightly clipped under some situations](https://github.com/Tatoeba/tatoeba2/issues/1709) (Assignee: trang)
 * [Design issues](https://github.com/Tatoeba/tatoeba2/issues/1665)
 * [Copy button overlaps with red sentences warning sign](https://github.com/Tatoeba/tatoeba2/issues/1598)
 * [Layout Problems in Windows Explorer](https://github.com/Tatoeba/tatoeba2/issues/1520) (Assignee: trang)
@@ -121,7 +117,6 @@ A very rough categorization of the issues. Not all issues appear here ("hard bac
 * [Standardize the way sentences as displayed in the "new look."](https://github.com/Tatoeba/tatoeba2/issues/2080)
 * [Give visual indication of current sort criterion and order for list of sentences with a given tag](https://github.com/Tatoeba/tatoeba2/issues/1991)
 * [Sentences on "Latest contributions" look like translations of one another](https://github.com/Tatoeba/tatoeba2/issues/1695)
-* [Display a drop down icon next to the flag.](https://github.com/Tatoeba/tatoeba2/issues/1104)
 * [when interface language is other than English, non-translated yet language names should appear last](https://github.com/Tatoeba/tatoeba2/issues/327)
 
 
@@ -155,7 +150,6 @@ A very rough categorization of the issues. Not all issues appear here ("hard bac
 * [Add export sentences to CSV](https://github.com/Tatoeba/tatoeba2/issues/1687)
 * [Allow more export options on the download page](https://github.com/Tatoeba/tatoeba2/issues/1609) (Assignee: jiru)
 * [Transcripts are not available for download.](https://github.com/Tatoeba/tatoeba2/issues/1515)
-* [Make a downloadable file that includes all the outdated ratings.](https://github.com/Tatoeba/tatoeba2/issues/1358)
 * [Exporting list of vocabulary](https://github.com/Tatoeba/tatoeba2/issues/1283)
 * [Importing list of vocabulary](https://github.com/Tatoeba/tatoeba2/issues/1282)
 * [sql export](https://github.com/Tatoeba/tatoeba2/issues/994)
@@ -178,6 +172,7 @@ A very rough categorization of the issues. Not all issues appear here ("hard bac
 * [Support macrolanguages](https://github.com/Tatoeba/tatoeba2/issues/1673)
 * [Rename languages to match ISO 639-3 names](https://github.com/Tatoeba/tatoeba2/issues/1670)
 * [Yucatec](https://github.com/Tatoeba/tatoeba2/issues/1645)
+* [Creation of Serbian Cyrillic and Latin converter](https://github.com/Tatoeba/tatoeba2/issues/1456)
 * [Add info to right-hand sidebar for "Add a new sentence" covering unsupported language](https://github.com/Tatoeba/tatoeba2/issues/549)
 * [Shanghainese transcription generation is suboptimal](https://github.com/Tatoeba/tatoeba2/issues/584)
 * [Simplified ‚Üî Traditional Mandarin Chinese transliterations cannot be edited](https://github.com/Tatoeba/tatoeba2/issues/2007)
@@ -190,15 +185,10 @@ A very rough categorization of the issues. Not all issues appear here ("hard bac
 
 
 # Out of scope
-* [Make seeing collaborative lists when clicking the list icon an opt-in option in members' settings.](https://github.com/Tatoeba/tatoeba2/issues/1911)
-* [filter by country](https://github.com/Tatoeba/tatoeba2/issues/1511)
-* [Creation of Serbian Cyrillic and Latin converter](https://github.com/Tatoeba/tatoeba2/issues/1456)
-* [It is no more possible to search favorites](https://github.com/Tatoeba/tatoeba2/issues/1069)
-* [Mass deletion of private messages](https://github.com/Tatoeba/tatoeba2/issues/968)
+* [Make seeing collaborative lists when clicking the list icon an opt-in option in members' settings.](https://github.com/Tatoeba/tatoeba2/issues/1911)  (Assignee: trang)
 * [Move back FAQ etc. to the site](https://github.com/Tatoeba/tatoeba2/issues/701)
 * [Provide webfonts for not widely supported fonts](https://github.com/Tatoeba/tatoeba2/issues/684)
-* [New translations won't appear after linking indirect sentences with the translation form open](https://github.com/Tatoeba/tatoeba2/issues/2051)
-* [Having an easier way to send a PM](https://github.com/Tatoeba/tatoeba2/issues/2094)
+* [New translations won't appear after linking indirect sentences with the translation form open](https://github.com/Tatoeba/tatoeba2/issues/2051) (Assignee: trang)
 
 
 ***
@@ -221,7 +211,7 @@ A very rough categorization of the issues. Not all issues appear here ("hard bac
 * [When linking sentences in the advanced search, more languages appear, even if they're not selected in the user's profile](https://github.com/Tatoeba/tatoeba2/issues/1783)
 * [Change the default choice of languages on  https://tatoeba.org/eng/activities/translate_sentences](https://github.com/Tatoeba/tatoeba2/issues/1727)
 * [Implement proper email validation on registration](https://github.com/Tatoeba/tatoeba2/issues/1703)
-* [Language of sentence reverts back if it's changed while editing the sentence](https://github.com/Tatoeba/tatoeba2/issues/1678)
+* [Language of sentence reverts back if it's changed while editing the sentence](https://github.com/Tatoeba/tatoeba2/issues/1678) (Assignee: trang)
 * [Better way to prevent the creation of spam users](https://github.com/Tatoeba/tatoeba2/issues/1613)
 * [Perhaps the "Time Out" error page needs to be changed from the Tatoeba Maintenance Mode page.](https://github.com/Tatoeba/tatoeba2/issues/1524)
 * [Allow users to "correct" Vocabulary feature](https://github.com/Tatoeba/tatoeba2/issues/1473)
@@ -262,9 +252,9 @@ A very rough categorization of the issues. Not all issues appear here ("hard bac
 * [remember "Filter by language" value on "Sentences wanted" page](https://github.com/Tatoeba/tatoeba2/issues/1256)
 * [Making it easier to talk to native speakers, specially admins and sentences](https://github.com/Tatoeba/tatoeba2/issues/1200)
 * [Add a Toggle Button to Show-Hide for Translations](https://github.com/Tatoeba/tatoeba2/issues/1157)
+* [It is no more possible to search favorites](https://github.com/Tatoeba/tatoeba2/issues/1069)
 * [Move the sort section to the top of the search page.](https://github.com/Tatoeba/tatoeba2/issues/1063) (On AndiPersti's ToDo)
 * [Some contributors are unaware that people reported mistakes on their sentences](https://github.com/Tatoeba/tatoeba2/issues/1046)
-* [Create a home page that is more useful for logged-in members.](https://github.com/Tatoeba/tatoeba2/issues/1045)
 * [Page for translating user's sentences should offer "not translated into", "with audio" filter](https://github.com/Tatoeba/tatoeba2/issues/683)
 * [Add a submit button to apply the filters in "Browse by language" page](https://github.com/Tatoeba/tatoeba2/issues/627) (Assignee: trang)
 * [Add "Not directly translated into language" drop-down to "translate the sentences of this user"](https://github.com/Tatoeba/tatoeba2/issues/373)
@@ -272,6 +262,5 @@ A very rough categorization of the issues. Not all issues appear here ("hard bac
 * [Show "sentence #" feature on home page](https://github.com/Tatoeba/tatoeba2/issues/810)
 * [Put the star (native language sentence indicator) in front of translations as well as just in front of the main sentence.](https://github.com/Tatoeba/tatoeba2/issues/2084)
 * [Offer ability to display translations on list of orphan sentences](https://github.com/Tatoeba/tatoeba2/issues/1943)
-* [Users are translating from the wrong language](https://github.com/Tatoeba/tatoeba2/issues/1700)
 * [Allow admins to set the correctness of all of a user's sentences to a value via the GUI](https://github.com/Tatoeba/tatoeba2/issues/937)
-* [Prevent new users from translating sentences in languages not listed in their profile](https://github.com/Tatoeba/tatoeba2/issues/897)
+* [Prevent new users from translating sentences in languages not listed in their profile](https://github.com/Tatoeba/tatoeba2/issues/897) and [Contributors sometimes translate from the wrong sentence](https://github.com/Tatoeba/tatoeba2/issues/2132)
