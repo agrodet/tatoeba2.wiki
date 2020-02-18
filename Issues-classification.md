@@ -21,7 +21,6 @@ A very rough categorization of the issues. Not all issues appear here ("hard bac
 * [Empty Sentence appearing as the first item on a list.](https://github.com/Tatoeba/tatoeba2/issues/1779)
 * [Sentences can be added/removed even when "Who can add/remove sentences" is set to "No one"](https://github.com/Tatoeba/tatoeba2/issues/1732)
 * [Possibility to have more restricted collaborative lists](https://github.com/Tatoeba/tatoeba2/issues/1704)
-* [Setting controlling number of sentences per page is ignored](https://github.com/Tatoeba/tatoeba2/issues/1597)
 * [When adding new sentences directly on a list's page, the user cannot choose a language](https://github.com/Tatoeba/tatoeba2/issues/1528)
 * [There are too many items on the drop-down "select" menu for public lists on the advanced search.](https://github.com/Tatoeba/tatoeba2/issues/1521)
 * [It takes too long to add translations from the same page into lists](https://github.com/Tatoeba/tatoeba2/issues/1460)
