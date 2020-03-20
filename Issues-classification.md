@@ -19,7 +19,6 @@ A very rough categorization of the issues. Not all issues appear here ("hard bac
 
 # List
 * [Empty Sentence appearing as the first item on a list.](https://github.com/Tatoeba/tatoeba2/issues/1779)
-* [Sentences can be added/removed even when "Who can add/remove sentences" is set to "No one"](https://github.com/Tatoeba/tatoeba2/issues/1732)
 * [Possibility to have more restricted collaborative lists](https://github.com/Tatoeba/tatoeba2/issues/1704)
 * [When adding new sentences directly on a list's page, the user cannot choose a language](https://github.com/Tatoeba/tatoeba2/issues/1528)
 * [There are too many items on the drop-down "select" menu for public lists on the advanced search.](https://github.com/Tatoeba/tatoeba2/issues/1521)
@@ -35,6 +34,8 @@ A very rough categorization of the issues. Not all issues appear here ("hard bac
 
 
 # Search
+* [Optimize filtering by native speakers](https://github.com/Tatoeba/tatoeba2/issues/2203)
+* [Only show original sentences in the advanced search](https://github.com/Tatoeba/tatoeba2/issues/2159)
 * [Feature Suggestion: Be able to search for "indirectly linked, but not directly linked"](https://github.com/Tatoeba/tatoeba2/issues/2031)
 * [Allow Searching Through Multiple Lists](https://github.com/Tatoeba/tatoeba2/issues/2013)
 * [Add ability to exclude sentences by specific owners in advanced search](https://github.com/Tatoeba/tatoeba2/issues/2008)
@@ -63,6 +64,8 @@ A very rough categorization of the issues. Not all issues appear here ("hard bac
 
 
 # Tag
+* ["filter by language" often fails to work correctly for sentences with a given tag](https://github.com/Tatoeba/tatoeba2/issues/2205)
+* [Sentence appears multiple times on "sentence with tag" list](https://github.com/Tatoeba/tatoeba2/issues/2170)
 * [Tag suggestions in "Browse by tags" page](https://github.com/Tatoeba/tatoeba2/issues/1946)
 * [Add a "tag icon" on the edit bar](https://github.com/Tatoeba/tatoeba2/issues/1923)
 * [Tags count is wrong](https://github.com/Tatoeba/tatoeba2/issues/1622)
@@ -87,6 +90,12 @@ A very rough categorization of the issues. Not all issues appear here ("hard bac
 
 
 # UI
+* [A real homepage for visitors](https://github.com/Tatoeba/tatoeba2/issues/2169)
+* [New design for sort options](https://github.com/Tatoeba/tatoeba2/issues/2161)
+* ["Browse by language" page is inconsitent with the other "Browse by" pages](https://github.com/Tatoeba/tatoeba2/issues/2157)
+* [Rework the Stats block](https://github.com/Tatoeba/tatoeba2/issues/2156)
+* [Overlapping elements in the advanced search using Internet Explorer](https://github.com/Tatoeba/tatoeba2/issues/2148)
+* [Make clicks on label change checkbox value](https://github.com/Tatoeba/tatoeba2/issues/2134)
 * [No icon is displayed properly on Edge](https://github.com/Tatoeba/tatoeba2/issues/2129)
 * [Some Unicode characters don't show up in list names](https://github.com/Tatoeba/tatoeba2/issues/2120)
 * [Remove / Improve "This feature is currently deactivated" block on Collection page](https://github.com/Tatoeba/tatoeba2/issues/2119)
@@ -99,29 +108,24 @@ A very rough categorization of the issues. Not all issues appear here ("hard bac
 * [Non-breakable spaces not visible on iPhones with default sans-serif font](https://github.com/Tatoeba/tatoeba2/issues/2026)
 * [Language levels and other icons in one's profile are wrongly rendered](https://github.com/Tatoeba/tatoeba2/issues/1985)
 * [It's unclear what "Relevance" means in the search options](https://github.com/Tatoeba/tatoeba2/issues/1926)
-* [On the Downloads page "9:00 GMT" needs to be "6:00"](https://github.com/Tatoeba/tatoeba2/issues/1920)
 * ["Add to list" icon is slightly clipped under some situations](https://github.com/Tatoeba/tatoeba2/issues/1709) (Assignee: trang)
 * [Design issues](https://github.com/Tatoeba/tatoeba2/issues/1665)
-* [Copy button overlaps with red sentences warning sign](https://github.com/Tatoeba/tatoeba2/issues/1598)
 * [Layout Problems in Windows Explorer](https://github.com/Tatoeba/tatoeba2/issues/1520) (Assignee: trang)
 * [It's hard to proofread long sentences ](https://github.com/Tatoeba/tatoeba2/issues/1462)
 * [Show a sentence in "red" when the correctness level is -1 everywhere you see the sentence on the website.](https://github.com/Tatoeba/tatoeba2/issues/1362)
 * [New tooltips](https://github.com/Tatoeba/tatoeba2/issues/1221) (On AndiPersti's ToDo)
 * [Pop up a confirmation message when someone tries to unlink sentences](https://github.com/Tatoeba/tatoeba2/issues/1203)
-* [Top Nav Bar Improvements: I'd suggest moving "Activity Timeline" to the "Community" menu and put some "help" related to contributing in the "Contribute" menu.](https://github.com/Tatoeba/tatoeba2/issues/1068)
 * [Change the colors of the "editable transcription" icon. (Reverse the colors.)](https://github.com/Tatoeba/tatoeba2/issues/952)
 * [Microsoft Edge web browser doesn't show important buttons](https://github.com/Tatoeba/tatoeba2/issues/761) (Assignee: trang)
 * [make tatoeba interface support right to left languages](https://github.com/Tatoeba/tatoeba2/issues/74)
 * [Indicate current sort criterion for pagination](https://github.com/Tatoeba/tatoeba2/issues/2108)
-* [Standardize the way sentences as displayed in the "new look."](https://github.com/Tatoeba/tatoeba2/issues/2080)
-* [Give visual indication of current sort criterion and order for list of sentences with a given tag](https://github.com/Tatoeba/tatoeba2/issues/1991)
 * [Sentences on "Latest contributions" look like translations of one another](https://github.com/Tatoeba/tatoeba2/issues/1695)
 * [when interface language is other than English, non-translated yet language names should appear last](https://github.com/Tatoeba/tatoeba2/issues/327)
 
 
 # UI-strings
+* [Insert a comma when sent or messages in inbox > 1,000](https://github.com/Tatoeba/tatoeba2/issues/2199)
 * [Consistency of tooltips](https://github.com/Tatoeba/tatoeba2/issues/2109)
-* [Consistency of punctuation in settings sentences](https://github.com/Tatoeba/tatoeba2/issues/2101)
 * [Review info text about original/derivative sentences](https://github.com/Tatoeba/tatoeba2/issues/1643)
 * [New rephrasing of "My sentence logs" string](https://github.com/Tatoeba/tatoeba2/issues/1638)
 * [Checkbox: "Display sentences with the new design"](https://github.com/Tatoeba/tatoeba2/issues/1591)
@@ -160,7 +164,6 @@ A very rough categorization of the issues. Not all issues appear here ("hard bac
 <a id='language-related'></a>
 # Language related (different kind of stuff)
 * [Enabling left-to-right/right-to-left detection for Yiddish](https://github.com/Tatoeba/tatoeba2/issues/2097)
-* [Enabling left-to-right/right-to-left detection for Ladino](https://github.com/Tatoeba/tatoeba2/issues/2096)
 * [Changing flag from right-align to left-align language place the final punctuation at the beginning](https://github.com/Tatoeba/tatoeba2/issues/2075)
 * [Possible Language Flag Improvement](https://github.com/Tatoeba/tatoeba2/issues/2020)
 * [Allow Latin transcription of Hebrew and Yiddish](https://github.com/Tatoeba/tatoeba2/issues/1959)
@@ -194,10 +197,15 @@ A very rough categorization of the issues. Not all issues appear here ("hard bac
 
 # The next two categorizations aren't very clear. Personal use.
 # Back logic
+* [Gmail has reported via email that PMs from Tatoeba look dangerous](https://github.com/Tatoeba/tatoeba2/issues/2209)
+* [Incorrect escaping when linking to sentences using the #sentence_number format](https://github.com/Tatoeba/tatoeba2/issues/2207)
+* [Occasional blackholes when sending a PM](https://github.com/Tatoeba/tatoeba2/issues/2198)
+* [AngularJS creates unencrypted cookies while CakePHP expects encrypted](https://github.com/Tatoeba/tatoeba2/issues/2202)
+* [Change the target of the "Need some help?" wiki links to match the language interface of Tatoeba](https://github.com/Tatoeba/tatoeba2/issues/2177)
+* [Opportunity of searching for wall posts](https://github.com/Tatoeba/tatoeba2/issues/2160)
 * [Add check for authenticated user in Translate and Adopt Sentence Actions ](https://github.com/Tatoeba/tatoeba2/issues/2090)
 * [Username existence check in registration form can fail](https://github.com/Tatoeba/tatoeba2/issues/2072)
 * [Wall posts don't get clickable links until after a page reload](https://github.com/Tatoeba/tatoeba2/issues/2040)
-* [UTF-8 characters in the CSS sometimes get interpreted as another encoding instead](https://github.com/Tatoeba/tatoeba2/issues/2039) (On AndiPersti's ToDo)
 * [Account deletion](https://github.com/Tatoeba/tatoeba2/issues/2014) (On AndiPersti's ToDo)
 * [Pinging should also work on the Wall](https://github.com/Tatoeba/tatoeba2/issues/1961)
 * [Create a Way for Admins to Delete Spam Lists](https://github.com/Tatoeba/tatoeba2/issues/1956)
@@ -232,6 +240,11 @@ A very rough categorization of the issues. Not all issues appear here ("hard bac
 
 <a id='design'></a>
 # Design (Means everything and nothing)
+* [Displaying only 5 translations is not enough for some users](https://github.com/Tatoeba/tatoeba2/issues/2210)
+* [a reply to a comment is not nested at the right level until browser is refreshed](https://github.com/Tatoeba/tatoeba2/issues/2196)
+* [It's not easy to reach a "group" of users](https://github.com/Tatoeba/tatoeba2/issues/2193)
+* [It's not clear that reviews apply to a particular sentence and not its translations](https://github.com/Tatoeba/tatoeba2/issues/2135)
+* [Contributors sometimes translate from the wrong sentence](https://github.com/Tatoeba/tatoeba2/issues/2132)
 * [Default order of indirectly-linked sentences](https://github.com/Tatoeba/tatoeba2/issues/1907)
 * [Possibility to have different link types](https://github.com/Tatoeba/tatoeba2/issues/1902)
 * [The activity timeline should be more flexible with deleted sentences](https://github.com/Tatoeba/tatoeba2/issues/1882)
