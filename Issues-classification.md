@@ -34,6 +34,10 @@ A very rough categorization of the issues. Not all issues appear here ("hard bac
 
 
 # Search
+* [In the advanced search, add "Rated OK by at least 1 member: Any / Yes / No"](https://github.com/Tatoeba/tatoeba2/issues/2261)
+* [In the advanced search give "Owned by a self-identified native: " 3 options](https://github.com/Tatoeba/tatoeba2/issues/2260)
+* [Allow searching for hyphenated compound words](https://github.com/Tatoeba/tatoeba2/issues/2255)
+* [Search results contains a sentence in the wrong language](https://github.com/Tatoeba/tatoeba2/issues/2226)
 * [Optimize filtering by native speakers](https://github.com/Tatoeba/tatoeba2/issues/2203)
 * [Only show original sentences in the advanced search](https://github.com/Tatoeba/tatoeba2/issues/2159)
 * [Feature Suggestion: Be able to search for "indirectly linked, but not directly linked"](https://github.com/Tatoeba/tatoeba2/issues/2031)
@@ -64,6 +68,7 @@ A very rough categorization of the issues. Not all issues appear here ("hard bac
 
 
 # Tag
+* [Show the most-recently tagged sentences at the top the "/tags/show_sentences_with_tag/" pages](https://github.com/Tatoeba/tatoeba2/issues/2237)
 * ["filter by language" often fails to work correctly for sentences with a given tag](https://github.com/Tatoeba/tatoeba2/issues/2205)
 * [Sentence appears multiple times on "sentence with tag" list](https://github.com/Tatoeba/tatoeba2/issues/2170)
 * [Tag suggestions in "Browse by tags" page](https://github.com/Tatoeba/tatoeba2/issues/1946)
@@ -90,6 +95,16 @@ A very rough categorization of the issues. Not all issues appear here ("hard bac
 
 
 # UI
+* [In new sentence design, the "Create" button to create a list can be mixed up as a "Search" button](https://github.com/Tatoeba/tatoeba2/issues/2337)
+* [The language selection dropdown on some pages is not searchable](https://github.com/Tatoeba/tatoeba2/issues/2328)
+* [In the new design, when the menu is expanded, the username is no longer visible](https://github.com/Tatoeba/tatoeba2/issues/2326)
+* [Add "UTC" to tooltip displayed when hovering over a time](https://github.com/Tatoeba/tatoeba2/issues/2319)
+* [Re-scrolling to same message on the Wall doesn't work](https://github.com/Tatoeba/tatoeba2/issues/2297)
+* [Language stats graph is irrelevant for "small" languages](https://github.com/Tatoeba/tatoeba2/issues/2285)
+* [Automatic scrolling from the log entry to the corresponding translation doesn't work with the new design](https://github.com/Tatoeba/tatoeba2/issues/2252)
+* [Closing the sentence edition form changes the ownership icon](https://github.com/Tatoeba/tatoeba2/issues/2232)
+* [Add detailed contributions stats on the profile page](https://github.com/Tatoeba/tatoeba2/issues/2228)
+* [[New design] Owner name disappears after editing](https://github.com/Tatoeba/tatoeba2/issues/2221)
 * [A real homepage for visitors](https://github.com/Tatoeba/tatoeba2/issues/2169)
 * [New design for sort options](https://github.com/Tatoeba/tatoeba2/issues/2161)
 * ["Browse by language" page is inconsitent with the other "Browse by" pages](https://github.com/Tatoeba/tatoeba2/issues/2157)
@@ -124,6 +139,7 @@ A very rough categorization of the issues. Not all issues appear here ("hard bac
 
 
 # UI-strings
+* [inconsistency in terms: "vocabulary" vs. "vocabulary items" vs. "vocabulary requests"](https://github.com/Tatoeba/tatoeba2/issues/2277)
 * [Insert a comma when sent or messages in inbox > 1,000](https://github.com/Tatoeba/tatoeba2/issues/2199)
 * [Consistency of tooltips](https://github.com/Tatoeba/tatoeba2/issues/2109)
 * [Review info text about original/derivative sentences](https://github.com/Tatoeba/tatoeba2/issues/1643)
@@ -133,6 +149,8 @@ A very rough categorization of the issues. Not all issues appear here ("hard bac
 
 
 # Vocabulary
+* [Blank page no vocabulary items are found](https://github.com/Tatoeba/tatoeba2/issues/2273)
+* [Vocabulary items' count isn't updated when new sentences are added](https://github.com/Tatoeba/tatoeba2/issues/2239)
 * [Vocabulary item feature is hard to discover](https://github.com/Tatoeba/tatoeba2/issues/1836)
 * [Add "comments" field to "Add vocabulary items" feature](https://github.com/Tatoeba/tatoeba2/issues/1715)
 * [Possibility to add a word/expression as a vocabulary item if it doesn't appear in a search](https://github.com/Tatoeba/tatoeba2/issues/1690)
@@ -143,6 +161,8 @@ A very rough categorization of the issues. Not all issues appear here ("hard bac
 * [Notify native users when an new item is added on Vocabulary Wanted](https://github.com/Tatoeba/tatoeba2/issues/1723)
 
 # Audio
+* [Possibility to have the audio contribution date below its author's name](https://github.com/Tatoeba/tatoeba2/issues/2275)
+* [Ease adding audio for contributors](https://github.com/Tatoeba/tatoeba2/issues/2271)
 * [audio list has double entries - https://tatoeba.org/eng/audio/index](https://github.com/Tatoeba/tatoeba2/issues/1856)
 * [Audio Counts are Wrong](https://github.com/Tatoeba/tatoeba2/issues/1574)
 * [Filter audio by license](https://github.com/Tatoeba/tatoeba2/issues/1465)
@@ -150,6 +170,8 @@ A very rough categorization of the issues. Not all issues appear here ("hard bac
 
 
 # Export
+* [Include based_on_id in the weelky exports](https://github.com/Tatoeba/tatoeba2/issues/2325)
+* [Linefeeds in sentence text are breaking the weekly export script](https://github.com/Tatoeba/tatoeba2/issues/2250)
 * [Add export sentences to CSV](https://github.com/Tatoeba/tatoeba2/issues/1687)
 * [Allow more export options on the download page](https://github.com/Tatoeba/tatoeba2/issues/1609) (Assignee: jiru)
 * [Transcripts are not available for download.](https://github.com/Tatoeba/tatoeba2/issues/1515)
@@ -197,7 +219,8 @@ A very rough categorization of the issues. Not all issues appear here ("hard bac
 
 # The next two categorizations aren't very clear. Personal use.
 # Back logic
-* [Gmail has reported via email that PMs from Tatoeba look dangerous](https://github.com/Tatoeba/tatoeba2/issues/2209)
+* [The English fallback for untranslated strings in other UI languages is not inflected for singular/plural](https://github.com/Tatoeba/tatoeba2/issues/2336)
+* [Gmail says that "trang.dictionary.project@gmail.com" is unsafe](https://github.com/Tatoeba/tatoeba2/issues/2303)
 * [Incorrect escaping when linking to sentences using the #sentence_number format](https://github.com/Tatoeba/tatoeba2/issues/2207)
 * [Occasional blackholes when sending a PM](https://github.com/Tatoeba/tatoeba2/issues/2198)
 * [AngularJS creates unencrypted cookies while CakePHP expects encrypted](https://github.com/Tatoeba/tatoeba2/issues/2202)
@@ -240,8 +263,12 @@ A very rough categorization of the issues. Not all issues appear here ("hard bac
 
 <a id='design'></a>
 # Design (Means everything and nothing)
+* [No redirection when changing language in the orphan sentences page](https://github.com/Tatoeba/tatoeba2/issues/2286)
+* ["Add sentence to list" checkbox affects unrelated sentences on the same page](https://github.com/Tatoeba/tatoeba2/issues/2280)
+* [Rework the "Latest contributions" to not duplicate linking / unlinking contributions](https://github.com/Tatoeba/tatoeba2/issues/2269)
+* [It's annoying to reselect every time the desired options on the "Translate sentences" page](https://github.com/Tatoeba/tatoeba2/issues/2229)
+* [Can't subscribe to a discussion without posting an unnecessary comment](https://github.com/Tatoeba/tatoeba2/issues/2223)
 * [Displaying only 5 translations is not enough for some users](https://github.com/Tatoeba/tatoeba2/issues/2210)
-* [a reply to a comment is not nested at the right level until browser is refreshed](https://github.com/Tatoeba/tatoeba2/issues/2196)
 * [It's not easy to reach a "group" of users](https://github.com/Tatoeba/tatoeba2/issues/2193)
 * [It's not clear that reviews apply to a particular sentence and not its translations](https://github.com/Tatoeba/tatoeba2/issues/2135)
 * [Contributors sometimes translate from the wrong sentence](https://github.com/Tatoeba/tatoeba2/issues/2132)
