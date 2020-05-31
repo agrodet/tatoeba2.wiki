@@ -121,7 +121,6 @@ A very rough categorization of the issues. Not all issues appear here ("hard bac
 * ["Add to list" icon is slightly clipped under some situations](https://github.com/Tatoeba/tatoeba2/issues/1709) (Assignee: trang) (Will be made obsolete by new design)
 * [Design issues](https://github.com/Tatoeba/tatoeba2/issues/1665)
 * [Layout Problems in Windows Explorer](https://github.com/Tatoeba/tatoeba2/issues/1520) (Assignee: trang)
-* [It's hard to proofread long sentences ](https://github.com/Tatoeba/tatoeba2/issues/1462) (Will be made obsolete by new design)
 * [Show a sentence in "red" when the correctness level is -1 everywhere you see the sentence on the website.](https://github.com/Tatoeba/tatoeba2/issues/1362)
 * [New tooltips](https://github.com/Tatoeba/tatoeba2/issues/1221) (On AndiPersti's ToDo)
 * [Pop up a confirmation message when someone tries to unlink sentences](https://github.com/Tatoeba/tatoeba2/issues/1203)
