@@ -113,7 +113,6 @@ A very rough categorization of the issues. Not all issues appear here ("hard bac
 * [Some Unicode characters don't show up in list names](https://github.com/Tatoeba/tatoeba2/issues/2120)
 * [Remove / Improve "This feature is currently deactivated" block on Collection page](https://github.com/Tatoeba/tatoeba2/issues/2119)
 * [Display the same font for all browsers](https://github.com/Tatoeba/tatoeba2/issues/2116)
-* [Add the new mail icon to wall posts](https://github.com/Tatoeba/tatoeba2/issues/2113)
 * [Make the different "info" md-icon more identifiable](https://github.com/Tatoeba/tatoeba2/issues/2103)
 * [Collapsing translations sometimes loses sight of the sentence block](https://github.com/Tatoeba/tatoeba2/issues/2093)
 * [Rework design of user pages](https://github.com/Tatoeba/tatoeba2/issues/2074)
