@@ -276,7 +276,6 @@ A very rough categorization of the issues. Not all issues appear here ("hard bac
 * [Unable to change sentence flag to "other language" when its language is not in your profile](https://github.com/Tatoeba/tatoeba2/issues/1614) (Will be made obsolete by new design)
 * [Include audio file contributions under "Contributions" in the Profile Page "Stats"](https://github.com/Tatoeba/tatoeba2/issues/1612)
 * [Wrong translations created via duplicate auto-link](https://github.com/Tatoeba/tatoeba2/issues/1599)
-* [Some pages for contributors are accessible by non-authenticated users](https://github.com/Tatoeba/tatoeba2/issues/1582)
 * [Notifications as PM instead of emails](https://github.com/Tatoeba/tatoeba2/issues/1441)
 * [Display warning when a user tries add a translation that is a duplicate](https://github.com/Tatoeba/tatoeba2/issues/1332)
 * [Add a "Link sentences" item to the "Contribute" menu.](https://github.com/Tatoeba/tatoeba2/issues/1263)
