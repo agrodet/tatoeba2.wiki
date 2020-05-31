@@ -293,4 +293,4 @@ A very rough categorization of the issues. Not all issues appear here ("hard bac
 * [Put the star (native language sentence indicator) in front of translations as well as just in front of the main sentence.](https://github.com/Tatoeba/tatoeba2/issues/2084)
 * [Offer ability to display translations on list of orphan sentences](https://github.com/Tatoeba/tatoeba2/issues/1943)
 * [Allow admins to set the correctness of all of a user's sentences to a value via the GUI](https://github.com/Tatoeba/tatoeba2/issues/937)
-* [Prevent new users from translating sentences in languages not listed in their profile](https://github.com/Tatoeba/tatoeba2/issues/897) and [Contributors sometimes translate from the wrong sentence](https://github.com/Tatoeba/tatoeba2/issues/2132)
+* [Contributors sometimes translate from the wrong sentence](https://github.com/Tatoeba/tatoeba2/issues/2132)
