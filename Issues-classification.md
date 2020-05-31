@@ -127,7 +127,6 @@ A very rough categorization of the issues. Not all issues appear here ("hard bac
 * [Change the colors of the "editable transcription" icon. (Reverse the colors.)](https://github.com/Tatoeba/tatoeba2/issues/952)
 * [Microsoft Edge web browser doesn't show important buttons](https://github.com/Tatoeba/tatoeba2/issues/761) (Assignee: trang) (Will be made obsolete by new design)
 * [make tatoeba interface support right to left languages](https://github.com/Tatoeba/tatoeba2/issues/74)
-* [Indicate current sort criterion for pagination](https://github.com/Tatoeba/tatoeba2/issues/2108)
 * [Sentences on "Latest contributions" look like translations of one another](https://github.com/Tatoeba/tatoeba2/issues/1695)
 * [when interface language is other than English, non-translated yet language names should appear last](https://github.com/Tatoeba/tatoeba2/issues/327)
 
