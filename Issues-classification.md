@@ -24,7 +24,6 @@ A very rough categorization of the issues. Not all issues appear here ("hard bac
 * [There are too many items on the drop-down "select" menu for public lists on the advanced search.](https://github.com/Tatoeba/tatoeba2/issues/1521)
 * [It takes too long to add translations from the same page into lists](https://github.com/Tatoeba/tatoeba2/issues/1460)
 * [It takes too long to add several lists ](https://github.com/Tatoeba/tatoeba2/issues/1394) (Will be made obsolete by new design)
-* [List Counts Don't Match -- On the List page and on the List of Lists](https://github.com/Tatoeba/tatoeba2/issues/1277)
 * [Restrict list to be editable by specifc members](https://github.com/Tatoeba/tatoeba2/issues/1159)
 * [Make it easier to remove a sentence from a list](https://github.com/Tatoeba/tatoeba2/issues/895)
 * [remember last criterion for sorting of list of lists](https://github.com/Tatoeba/tatoeba2/issues/662)
