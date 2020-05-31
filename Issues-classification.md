@@ -107,7 +107,6 @@ A very rough categorization of the issues. Not all issues appear here ("hard bac
 * [A real homepage for visitors](https://github.com/Tatoeba/tatoeba2/issues/2169)
 * [New design for sort options](https://github.com/Tatoeba/tatoeba2/issues/2161)
 * ["Browse by language" page is inconsitent with the other "Browse by" pages](https://github.com/Tatoeba/tatoeba2/issues/2157)
-* [Rework the Stats block](https://github.com/Tatoeba/tatoeba2/issues/2156)
 * [Overlapping elements in the advanced search using Internet Explorer](https://github.com/Tatoeba/tatoeba2/issues/2148)
 * [Make clicks on label change checkbox value](https://github.com/Tatoeba/tatoeba2/issues/2134)
 * [No icon is displayed properly on Edge](https://github.com/Tatoeba/tatoeba2/issues/2129)
