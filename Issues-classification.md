@@ -115,7 +115,6 @@ A very rough categorization of the issues. Not all issues appear here ("hard bac
 * [Make the different "info" md-icon more identifiable](https://github.com/Tatoeba/tatoeba2/issues/2103)
 * [Collapsing translations sometimes loses sight of the sentence block](https://github.com/Tatoeba/tatoeba2/issues/2093)
 * [Rework design of user pages](https://github.com/Tatoeba/tatoeba2/issues/2074)
-* [Replace CSS property "box-shadow" under language icons with "filter: drop-shadow"](https://github.com/Tatoeba/tatoeba2/issues/2046)
 * [Non-breakable spaces not visible on iPhones with default sans-serif font](https://github.com/Tatoeba/tatoeba2/issues/2026)
 * [Language levels and other icons in one's profile are wrongly rendered](https://github.com/Tatoeba/tatoeba2/issues/1985)
 * [It's unclear what "Relevance" means in the search options](https://github.com/Tatoeba/tatoeba2/issues/1926)
