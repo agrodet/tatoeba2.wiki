@@ -165,7 +165,6 @@ A very rough categorization of the issues. Not all issues appear here ("hard bac
 # Export
 * [Include based_on_id in the weelky exports](https://github.com/Tatoeba/tatoeba2/issues/2325)
 * [Linefeeds in sentence text are breaking the weekly export script](https://github.com/Tatoeba/tatoeba2/issues/2250)
-* [Add export sentences to CSV](https://github.com/Tatoeba/tatoeba2/issues/1687)
 * [Allow more export options on the download page](https://github.com/Tatoeba/tatoeba2/issues/1609) (Assignee: jiru)
 * [Transcripts are not available for download.](https://github.com/Tatoeba/tatoeba2/issues/1515)
 * [Exporting list of vocabulary](https://github.com/Tatoeba/tatoeba2/issues/1283)
